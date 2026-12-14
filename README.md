@@ -4,12 +4,12 @@ Proyecto final del curso de Data Analysis con Python.
 
 **Rol:** consultor externo para un inversor que quiere comprar un departamento en CABA para ponerlo en alquiler.
 
-**Pregunta de investigación:** _(completar)_
+**Pregunta de investigación:** ¿En qué barrios de CABA conviene comprar un departamento para alquilar, considerando el precio de compra, el alquiler que se puede cobrar y las expensas?
 
 ## Dataset
 
-- **Fuente:** "Property Prices in CABA – Zonaprop Data", publicado en Kaggle por martinbasualdo. _(agregar link)_
-- **Licencia:** _(completar desde la página de Kaggle)_
+- **Fuente:** "Property Prices in CABA – Zonaprop Data", publicado en Kaggle por Martín Basualdo: https://www.kaggle.com/datasets/martinbasualdo/property-prices-in-caba-zonaprop-data
+- **Licencia:** MIT
 - **Qué contiene:** avisos de departamentos en venta y en alquiler publicados en Zonaprop para la Ciudad de Buenos Aires.
 - **Período:** relevamientos de septiembre 2024, marzo 2025 y julio 2025.
 - **Registros:** 57.343 avisos de alquiler y 50.691 de venta.
