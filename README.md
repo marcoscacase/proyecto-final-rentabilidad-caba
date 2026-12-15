@@ -57,9 +57,10 @@ Resultado: 29.541 avisos de alquiler y 34.176 de venta.
 ```
 ├── README.md
 ├── notebook.ipynb
-└── data/
-    ├── alquiler_departamentos.csv
-    └── venta_departamentos.csv
+├── data/
+│   ├── alquiler_departamentos.csv
+│   └── venta_departamentos.csv
+└── images/          # gráficos generados por el notebook
 ```
 
 ## Cómo correr el notebook
